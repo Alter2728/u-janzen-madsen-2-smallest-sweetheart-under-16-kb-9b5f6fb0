@@ -11,7 +11,7 @@ for f in os.listdir(I):
  a,b,H,S=json.load(open(I+'/'+f,encoding='utf-8')).values()
  m={w.lower()for w in W(S)if len(w)>2}
  R=list(dict.fromkeys(n for h in H if h[0]=='u'and m&{w.lower()for w in W(h[6:])}for n in N(h[6:])))
- r=' '.join([a,M['hysdtdasayedlybd'.find(b[0]+b[-1])//2]]+R)
+ r=' '.join([a,M['hysdtdasayedlybd'.find((b:=b.lower())[0]+b[-1])//2]]+R)
  C=[W(h[11:].lower())for h in H if h[0]=='c']
  if C and W(r.lower())==C[-1]:r+=' x'
  e=[];s=''
